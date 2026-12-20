@@ -15,7 +15,7 @@ I also run a small independent, AI-assisted research lab: formal mathematics in 
 
 ## Citizen science and applied AI tooling
 
-- Exploratory searches on public astronomy data (Gaia, DESI, TESS, Euclid), shared as candidates, not claims, through [Skydex](https://github.com/seryn33/skydex).
+- Exploratory searches on public astronomy data (Gaia, DESI, TESS, Euclid), shared as candidates, not claims, through [Skydex](https://github.com/macrogrants/skydex).
 - Prompt ID tools: [frontiere-web](https://github.com/seryn33/frontiere-web) and [motion-studio](https://github.com/seryn33/motion-studio) (agent skills), and [an AI guide for physicians](https://github.com/seryn33/-ia-minute-medecin-site) (French).
 
 ## Method and AI transparency
